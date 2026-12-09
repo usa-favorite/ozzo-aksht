@@ -1,0 +1,209 @@
+:root {
+  --bg: #1b1b1b;
+  --card: #252525;
+  --ink: #f5f5f5;
+  --text: #f5f5f5;
+  --muted: #bdbdc0;
+  --brand: #607cff;
+  --brand2: #4c65e5;
+  --a: #607cff;
+  --b: #e5c08b;
+  --ring: rgba(255, 255, 255, .16);
+  --shadow: 0 12px 32px rgba(0, 0, 0, .4);
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  color: #f5f5f5 !important;
+  background-color: #1b1b1b !important;
+  background-image:
+    radial-gradient(ellipse at 18% 24%, rgba(255, 255, 255, .1), transparent 42%),
+    linear-gradient(145deg, #242424, #171717 72%) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+strong,
+b {
+  color: #f5f5f5;
+}
+
+p,
+li,
+small,
+.muted,
+.meta,
+.sub,
+.lead,
+.empty,
+.stat .t {
+  color: #bdbdc0 !important;
+}
+
+a {
+  color: #e5c08b;
+}
+
+a:hover {
+  color: #7890ff;
+}
+
+.header,
+.nav,
+header.gn {
+  color: #f5f5f5 !important;
+  background: rgba(27, 27, 27, .96) !important;
+  border-color: rgba(255, 255, 255, .16) !important;
+  backdrop-filter: blur(10px);
+}
+
+.brand,
+.logo,
+.logo span {
+  color: #e5c08b !important;
+}
+
+img[src*="battlerush-logo.svg"] {
+  display: block;
+  width: auto !important;
+  height: 44px !important;
+  object-fit: contain;
+  filter: grayscale(1) sepia(1) saturate(1.35) hue-rotate(3deg) brightness(1.12);
+}
+
+.logo img[src*="Boss Logo.svg"] {
+  filter: grayscale(1) sepia(1) saturate(1.35) hue-rotate(3deg) brightness(1.12);
+}
+
+.header .menu a,
+.nav .menu a,
+.nav a {
+  color: #f5f5f5 !important;
+}
+
+.header .menu a:hover,
+.nav .menu a:hover {
+  color: #e5c08b !important;
+}
+
+.hero {
+  color: #f5f5f5 !important;
+  background: linear-gradient(125deg, #303030, #1d1d1d 68%) !important;
+  border-color: rgba(255, 255, 255, .14) !important;
+}
+
+.hero p {
+  color: #c9c9cb !important;
+}
+
+.card,
+.modal,
+.tile {
+  color: #f5f5f5 !important;
+  background: linear-gradient(150deg, #292929, #202020 76%) !important;
+  border-color: rgba(255, 255, 255, .14) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .3) !important;
+}
+
+section[style*="background"],
+.section[style*="background"] {
+  background: transparent !important;
+}
+
+.tag,
+.badge,
+.kudos .pill {
+  color: #f5f5f5 !important;
+  background: rgba(96, 124, 255, .16) !important;
+  border: 1px solid rgba(120, 144, 255, .42) !important;
+}
+
+button:not(.burger),
+.btn,
+.cta,
+.touch button {
+  color: #fff !important;
+  background: linear-gradient(135deg, #637dff, #4c65e5) !important;
+  border: 1px solid rgba(125, 146, 255, .75) !important;
+  border-radius: 999px;
+  box-shadow: 0 8px 22px rgba(77, 101, 232, .2);
+}
+
+.btn-ghost,
+.btn.ghost,
+.burger {
+  color: #f5f5f5 !important;
+  background: transparent !important;
+  border: 1px solid rgba(255, 255, 255, .38) !important;
+  box-shadow: none !important;
+}
+
+button:hover,
+.btn:hover,
+.cta:hover {
+  filter: brightness(1.1);
+}
+
+input,
+textarea,
+select,
+.kbd,
+code,
+code.code {
+  color: #f5f5f5 !important;
+  background: #171717 !important;
+  border-color: rgba(255, 255, 255, .2) !important;
+}
+
+canvas {
+  background-color: #171717 !important;
+  border-color: rgba(229, 192, 139, .5) !important;
+}
+
+table {
+  color: #f5f5f5;
+}
+
+thead th {
+  color: #e5c08b !important;
+  border-color: rgba(255, 255, 255, .2) !important;
+}
+
+tbody td {
+  border-color: rgba(255, 255, 255, .12) !important;
+}
+
+tbody tr:hover {
+  background: rgba(255, 255, 255, .06) !important;
+}
+
+footer,
+.footer,
+.foot {
+  color: #bdbdc0 !important;
+  background: #191919 !important;
+  border-color: rgba(255, 255, 255, .14) !important;
+}
+
+[style*="color:#334155"],
+[style*="color: #334155"],
+[style*="color:#475569"],
+[style*="color: #475569"],
+[style*="color:#64748b"],
+[style*="color: #64748b"] {
+  color: #bdbdc0 !important;
+}
+
+::selection {
+  color: #fff;
+  background: #4c65e5;
+}
